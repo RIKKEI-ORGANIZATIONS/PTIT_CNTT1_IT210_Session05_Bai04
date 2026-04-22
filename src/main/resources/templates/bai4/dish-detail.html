@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+      layout:decorate="~{bai4/layout/main-layout}">
+
+<head>
+    <title>Chi tiết món ăn</title>
+</head>
+
+<body>
+
+<div layout:fragment="content">
+    <h2>Chi tiết món ăn</h2>
+
+    <p>Tên: Phở bò</p>
+    <p>Giá: 45000</p>
+    <p>Mô tả: Món ăn truyền thống</p>
+
+    <a th:href="@{/bai4/list}">Quay lại</a>
+</div>
+
+</body>
+</html>

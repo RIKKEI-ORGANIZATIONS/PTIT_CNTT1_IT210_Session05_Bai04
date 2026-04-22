@@ -1,0 +1,9 @@
+| Tiêu chí         | (A) Copy-Paste Header/Footer              | (B) Layout Dialect (layout:decorate) |
+|----------        |-----------------------------              |--------------------------------------|
+| Cách thực hiện   | Sao chép header/footer vào từng file HTML | Tạo layout chung và các trang con kế thừa |
+| Tính tái sử dụng | Thấp                                      | Cao |
+| Bảo trì          | Khó, phải sửa nhiều file                  | Dễ, chỉ sửa 1 nơi |
+| Độ sạch code     | Lặp lại, rối                              | Gọn gàng |
+| Mở rộng          | Khó                                       | Dễ |
+| Setup ban đầu    | Không cần                                 | Cần cấu hình LayoutDialect |
+| Phù hợp          | Project nhỏ                               | Project vừa/lớn |
